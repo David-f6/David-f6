@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/david-feix-af/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.root-me.org/david.feix"><img src="https://img.shields.io/badge/Root--Me-000000?style=for-the-badge&logo=hackthebox&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Root--Me_PRO-david.feix-000000?style=for-the-badge&logo=hackthebox&logoColor=white" />
 </p>
 
 ---
@@ -14,7 +14,7 @@
 
 - 🎓 Élève ingénieur à l'**ESIEA**, majeure **cybersécurité**
 - 🛰️ Alternant ingénieur au sein d'un **NOC réseau** (supervision, incidents, infra)
-- 🚩 Je pratique les **CTF** et challenges sur Root-Me
+- 🚩 Je pratique les **CTF** et challenges sur Root-Me PRO
 - 🏠 Je construis un **homelab** : services auto-hébergés, redondance, segmentation réseau
 - 📫 Me contacter : via [LinkedIn](https://www.linkedin.com/in/david-feix-af/)
 
