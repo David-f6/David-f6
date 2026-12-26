@@ -39,9 +39,26 @@ Un lab d'attaque/défense **100 % local sous Docker** : une machine Kali attaque
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
 </p>
 
-### 📂 Autres projets
+### 🆕 Nouveaux projets
 
-- 📦 [**SOKOBAN**](https://github.com/David-f6/SOKOBAN) : jeu de puzzle Sokoban
+**À essayer directement dans le navigateur**, sans rien installer :
+
+| Projet | Ce que c'est | |
+|---|---|---|
+| 🚩 [**mini-ctf**](https://github.com/David-f6/mini-ctf) | 13 missions réseau, web et crypto à résoudre dans un terminal, sur un labo simulé | [Jouer](https://david-f6.github.io/mini-ctf/) |
+| 🔍 [**analyseur-de-logs**](https://github.com/David-f6/analyseur-de-logs) | Analyse de captures pcap et de journaux Windows, SSH, DNS et Cisco, avec détection d'attaques | [Ouvrir](https://david-f6.github.io/analyseur-de-logs/) |
+| 🌐 [**simulateur-reseau**](https://github.com/David-f6/simulateur-reseau) | VLAN, STP, VRRP et OSPF simulés trame par trame, avec une CLI sur chaque équipement | [Ouvrir](https://david-f6.github.io/simulateur-reseau/) |
+
+**En dépôt privé** :
+
+- 💶 **Cashservice** : suivi de comptes de plusieurs banques, cashflow prévisionnel, budgets et objectifs d'épargne (Node.js, sans dépendance)
+- 🖥️ **Interface VPS** : tableau de bord en lecture seule des projets d'un serveur, avec connexion par passkey et double authentification (Node.js, systemd)
+- 🤖 **Figurine à écran rond** : compagnon de bureau à imprimer en 3D, avec visage animé, météo et mini-jeux sur écran tactile (ESP32-S3, C++)
+- 📺 **Chromecast avec Google TV** : désactivation de la télémétrie et des publicités, et accueil épuré (PowerShell, ADB)
+
+### 📂 Projets de cours
+
+- 📦 [**SOKOBAN**](https://github.com/David-f6/SOKOBAN) : jeu de puzzle Sokoban en console, en Java
 - ☕ [**poo-java**](https://github.com/David-f6/poo-java) : travaux de programmation orientée objet en Java
 
 ---
@@ -49,7 +66,7 @@ Un lab d'attaque/défense **100 % local sous Docker** : une machine Kali attaque
 ### 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,python,c,java,docker,grafana,git,githubactions,mysql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,powershell,python,c,cpp,java,js,nodejs,arduino,docker,grafana,git,githubactions,mysql&theme=dark" />
 </p>
 
 <p align="center">
