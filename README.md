@@ -54,17 +54,15 @@ Un lab d'attaque/défense **100 % local sous Docker** : une machine Kali attaque
 - 🤖 [**Figurine à écran rond**](https://github.com/David-f6/kirby-model-3d) : compagnon de bureau à imprimer en 3D, avec visage animé, météo et mini-jeux sur écran tactile (ESP32-S3, C++)
 - 📺 [**Chromecast avec Google TV**](https://github.com/David-f6/chromecast-google-tv) : désactivation de la télémétrie et des publicités, et accueil épuré (PowerShell, ADB)
 - 🗃️ [**fusion-jwl**](https://github.com/David-f6/fusion-jwl) : réunit deux sauvegardes JW Library dans le navigateur, sans rien envoyer à un serveur (Python, JavaScript, Pyodide). En ligne sur [fusion.dfeix.fr](https://fusion.dfeix.fr)
-- 🐳 [**devops-tuto**](https://github.com/David-f6/devops-tuto) : application Flask d'exercice, déployée avec Docker et Ansible
 
 **En dépôt privé** :
 
 - 💶 **Cashservice** : suivi de comptes de plusieurs banques, cashflow prévisionnel, budgets et objectifs d'épargne (Node.js, sans dépendance)
 - 🖥️ **Interface VPS** : tableau de bord en lecture seule des projets d'un serveur, avec connexion par passkey et double authentification (Node.js, systemd)
 
-### 📂 Projets de cours
+### 📂 Projet de cours
 
 - 📦 [**SOKOBAN**](https://github.com/David-f6/SOKOBAN) : jeu de puzzle Sokoban en console, en Java
-- ☕ [**poo-java**](https://github.com/David-f6/poo-java) : travaux de programmation orientée objet en Java
 
 ---
 
