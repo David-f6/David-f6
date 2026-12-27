@@ -49,12 +49,17 @@ Un lab d'attaque/défense **100 % local sous Docker** : une machine Kali attaque
 | 🔍 [**analyseur-de-logs**](https://github.com/David-f6/analyseur-de-logs) | Analyse de captures pcap et de journaux Windows, SSH, DNS et Cisco, avec détection d'attaques | [Ouvrir](https://david-f6.github.io/analyseur-de-logs/) |
 | 🌐 [**simulateur-reseau**](https://github.com/David-f6/simulateur-reseau) | VLAN, STP, VRRP et OSPF simulés trame par trame, avec une CLI sur chaque équipement | [Ouvrir](https://david-f6.github.io/simulateur-reseau/) |
 
+**Code à consulter** :
+
+- 🤖 [**Figurine à écran rond**](https://github.com/David-f6/kirby-model-3d) : compagnon de bureau à imprimer en 3D, avec visage animé, météo et mini-jeux sur écran tactile (ESP32-S3, C++)
+- 📺 [**Chromecast avec Google TV**](https://github.com/David-f6/chromecast-google-tv) : désactivation de la télémétrie et des publicités, et accueil épuré (PowerShell, ADB)
+- 🗃️ [**BDD-FUSION**](https://github.com/David-f6/BDD-FUSION) : page web qui fusionne deux bases SQLite (Python, Flask)
+- 🐳 [**devops-tuto**](https://github.com/David-f6/devops-tuto) : application Flask d'exercice, déployée avec Docker et Ansible
+
 **En dépôt privé** :
 
 - 💶 **Cashservice** : suivi de comptes de plusieurs banques, cashflow prévisionnel, budgets et objectifs d'épargne (Node.js, sans dépendance)
 - 🖥️ **Interface VPS** : tableau de bord en lecture seule des projets d'un serveur, avec connexion par passkey et double authentification (Node.js, systemd)
-- 🤖 **Figurine à écran rond** : compagnon de bureau à imprimer en 3D, avec visage animé, météo et mini-jeux sur écran tactile (ESP32-S3, C++)
-- 📺 **Chromecast avec Google TV** : désactivation de la télémétrie et des publicités, et accueil épuré (PowerShell, ADB)
 
 ### 📂 Projets de cours
 
