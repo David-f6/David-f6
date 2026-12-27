@@ -53,7 +53,7 @@ Un lab d'attaque/défense **100 % local sous Docker** : une machine Kali attaque
 
 - 🤖 [**Figurine à écran rond**](https://github.com/David-f6/kirby-model-3d) : compagnon de bureau à imprimer en 3D, avec visage animé, météo et mini-jeux sur écran tactile (ESP32-S3, C++)
 - 📺 [**Chromecast avec Google TV**](https://github.com/David-f6/chromecast-google-tv) : désactivation de la télémétrie et des publicités, et accueil épuré (PowerShell, ADB)
-- 🗃️ [**BDD-FUSION**](https://github.com/David-f6/BDD-FUSION) : page web qui fusionne deux bases SQLite (Python, Flask)
+- 🗃️ [**fusion-jwl**](https://github.com/David-f6/fusion-jwl) : réunit deux sauvegardes JW Library dans le navigateur, sans rien envoyer à un serveur (Python, JavaScript, Pyodide). En ligne sur [fusion.dfeix.fr](https://fusion.dfeix.fr)
 - 🐳 [**devops-tuto**](https://github.com/David-f6/devops-tuto) : application Flask d'exercice, déployée avec Docker et Ansible
 
 **En dépôt privé** :
